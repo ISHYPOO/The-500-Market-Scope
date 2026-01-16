@@ -2,3 +2,6 @@
 pandas
 lxml
 openpyxl
+yfinance
+plotly
+matplotlib
